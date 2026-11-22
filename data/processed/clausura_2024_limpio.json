@@ -1,0 +1,222 @@
+[
+  {
+    "equipo": "Santa Fe",
+    "puntos": 37,
+    "diferencia_goles": 14,
+    "forma": "WDWDL",
+    "partidos_ganados": 10,
+    "partidos_empatados": 7,
+    "partidos_perdidos": 2,
+    "goles_favor": 26,
+    "goles_contra": 12
+  },
+  {
+    "equipo": "America de Cali",
+    "puntos": 37,
+    "diferencia_goles": 11,
+    "forma": "WDLLL",
+    "partidos_ganados": 11,
+    "partidos_empatados": 4,
+    "partidos_perdidos": 4,
+    "goles_favor": 27,
+    "goles_contra": 16
+  },
+  {
+    "equipo": "Millonarios",
+    "puntos": 35,
+    "diferencia_goles": 14,
+    "forma": "WDDWW",
+    "partidos_ganados": 10,
+    "partidos_empatados": 5,
+    "partidos_perdidos": 4,
+    "goles_favor": 27,
+    "goles_contra": 13
+  },
+  {
+    "equipo": "Deportes Tolima",
+    "puntos": 34,
+    "diferencia_goles": 13,
+    "forma": "WLWWD",
+    "partidos_ganados": 10,
+    "partidos_empatados": 4,
+    "partidos_perdidos": 5,
+    "goles_favor": 25,
+    "goles_contra": 12
+  },
+  {
+    "equipo": "Atletico Nacional",
+    "puntos": 32,
+    "diferencia_goles": 7,
+    "forma": "LDDDW",
+    "partidos_ganados": 9,
+    "partidos_empatados": 5,
+    "partidos_perdidos": 5,
+    "goles_favor": 27,
+    "goles_contra": 20
+  },
+  {
+    "equipo": "Junior",
+    "puntos": 31,
+    "diferencia_goles": 10,
+    "forma": "WDDDW",
+    "partidos_ganados": 8,
+    "partidos_empatados": 7,
+    "partidos_perdidos": 4,
+    "goles_favor": 26,
+    "goles_contra": 16
+  },
+  {
+    "equipo": "Once Caldas",
+    "puntos": 31,
+    "diferencia_goles": 2,
+    "forma": "LDLLD",
+    "partidos_ganados": 9,
+    "partidos_empatados": 4,
+    "partidos_perdidos": 6,
+    "goles_favor": 21,
+    "goles_contra": 19
+  },
+  {
+    "equipo": "Deportivo Pasto",
+    "puntos": 30,
+    "diferencia_goles": 7,
+    "forma": "WDWLW",
+    "partidos_ganados": 9,
+    "partidos_empatados": 3,
+    "partidos_perdidos": 7,
+    "goles_favor": 25,
+    "goles_contra": 18
+  },
+  {
+    "equipo": "Independiente Medellin",
+    "puntos": 29,
+    "diferencia_goles": 8,
+    "forma": "WDWWW",
+    "partidos_ganados": 7,
+    "partidos_empatados": 8,
+    "partidos_perdidos": 4,
+    "goles_favor": 23,
+    "goles_contra": 15
+  },
+  {
+    "equipo": "Bucaramanga",
+    "puntos": 28,
+    "diferencia_goles": 4,
+    "forma": "WWDLL",
+    "partidos_ganados": 8,
+    "partidos_empatados": 4,
+    "partidos_perdidos": 7,
+    "goles_favor": 21,
+    "goles_contra": 17
+  },
+  {
+    "equipo": "Fortaleza FC",
+    "puntos": 27,
+    "diferencia_goles": 3,
+    "forma": "LLWWL",
+    "partidos_ganados": 7,
+    "partidos_empatados": 6,
+    "partidos_perdidos": 6,
+    "goles_favor": 23,
+    "goles_contra": 20
+  },
+  {
+    "equipo": "Deportivo Pereira",
+    "puntos": 27,
+    "diferencia_goles": 1,
+    "forma": "WDDWW",
+    "partidos_ganados": 7,
+    "partidos_empatados": 6,
+    "partidos_perdidos": 6,
+    "goles_favor": 19,
+    "goles_contra": 18
+  },
+  {
+    "equipo": "La Equidad",
+    "puntos": 22,
+    "diferencia_goles": -6,
+    "forma": "LDLWL",
+    "partidos_ganados": 5,
+    "partidos_empatados": 7,
+    "partidos_perdidos": 7,
+    "goles_favor": 20,
+    "goles_contra": 26
+  },
+  {
+    "equipo": "Rionegro Aguilas",
+    "puntos": 21,
+    "diferencia_goles": -9,
+    "forma": "WLLLL",
+    "partidos_ganados": 5,
+    "partidos_empatados": 6,
+    "partidos_perdidos": 8,
+    "goles_favor": 18,
+    "goles_contra": 27
+  },
+  {
+    "equipo": "Patriotas",
+    "puntos": 20,
+    "diferencia_goles": -6,
+    "forma": "LWLWD",
+    "partidos_ganados": 5,
+    "partidos_empatados": 5,
+    "partidos_perdidos": 9,
+    "goles_favor": 23,
+    "goles_contra": 29
+  },
+  {
+    "equipo": "Alianza Petrolera",
+    "puntos": 17,
+    "diferencia_goles": -8,
+    "forma": "LDWLD",
+    "partidos_ganados": 4,
+    "partidos_empatados": 5,
+    "partidos_perdidos": 10,
+    "goles_favor": 17,
+    "goles_contra": 25
+  },
+  {
+    "equipo": "Deportivo Cali",
+    "puntos": 17,
+    "diferencia_goles": -13,
+    "forma": "LLLWW",
+    "partidos_ganados": 4,
+    "partidos_empatados": 5,
+    "partidos_perdidos": 10,
+    "goles_favor": 15,
+    "goles_contra": 28
+  },
+  {
+    "equipo": "Jaguares",
+    "puntos": 15,
+    "diferencia_goles": -15,
+    "forma": "LDWLL",
+    "partidos_ganados": 3,
+    "partidos_empatados": 6,
+    "partidos_perdidos": 10,
+    "goles_favor": 9,
+    "goles_contra": 24
+  },
+  {
+    "equipo": "Chico",
+    "puntos": 15,
+    "diferencia_goles": -21,
+    "forma": "LWDLW",
+    "partidos_ganados": 4,
+    "partidos_empatados": 3,
+    "partidos_perdidos": 12,
+    "goles_favor": 13,
+    "goles_contra": 34
+  },
+  {
+    "equipo": "Envigado",
+    "puntos": 13,
+    "diferencia_goles": -16,
+    "forma": "LWLDL",
+    "partidos_ganados": 3,
+    "partidos_empatados": 4,
+    "partidos_perdidos": 12,
+    "goles_favor": 9,
+    "goles_contra": 25
+  }
+]

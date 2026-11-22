@@ -23,6 +23,14 @@ print(len(stadings))
 for table in datos["response"][0]["league"]["standings"]:
     print(table[0]["group"])
 
+# table data: Primera A: Clausura 2024
+for table in datos["response"][0]["league"]["standings"]:
+    if table[0]["group"] == "Primera A: Clausura":
+        clausura_2024 = table
+        with open("clausura_2024.json", "w", encoding="utf-8") as archivo:
+            json.dump(clausura_2024, archivo, indent=2, ensure_ascii=False)
+            print("Archivo 'clausura_2024.json' creado con éxito.")
+
 """
 with open("league.json", "w", encoding="utf-8") as archivo:
     json.dump(datos, archivo, indent=2, ensure_ascii=False)
