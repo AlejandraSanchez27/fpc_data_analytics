@@ -6,11 +6,20 @@ with open("./data/raw/clausura_2024.json", "r", encoding="utf-8") as archivo:
 equipos_limpios = []
 
 for equipo in clausura_2024:
+    forma = equipo["form"]
+    score_tendencia = 0
+    for letra in forma:
+        if letra == "W":
+            score_tendencia += 3
+        elif letra == "D":
+            score_tendencia += 1
+        
     equipos_limpios.append({
         "equipo": equipo["team"]["name"],
         "puntos": equipo["points"],
         "diferencia_goles": equipo["goalsDiff"],
         "forma": equipo["form"],
+        "score_tendencia": score_tendencia,
         "partidos_ganados": equipo["all"]["win"],
         "partidos_empatados": equipo["all"]["draw"],
         "partidos_perdidos": equipo["all"]["lose"],
